@@ -1,0 +1,87 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+.conteniar{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #FDFFE9;
+}
+.box{
+  width: 600px;
+  height: 600px;
+  position: absolute;
+}
+.first{
+  width: 250px;
+  height: 250px;
+  position: absolute;
+  left: 130px;
+  bottom: 100px;
+  border-radius: 50%;
+  z-index: 1;
+  background-color: #01385E;
+}
+.second{
+  width: 180px;
+  height: 180px;
+  background-color: #81CAFE;
+  position: absolute;
+  left: 165px;
+  bottom: 132px;
+  border-radius: 50%; 
+  z-index: 1; 
+}
+.third{
+    width: 50px;
+  height: 50px;
+  background-color:#01385E;
+  position: absolute;
+  left: 230px;
+  bottom: 200px;
+  border-radius: 50%;  
+  z-index: 1;
+}
+.fourth{
+width: 180px;
+height: 180px;
+background-color: #FDFFE9;
+position: absolute;
+right: 120px;
+bottom: 160px;
+border: 40px solid #01385E;
+border-top-right-radius: 50%;
+}
+.fifth{
+  width: 90px;
+  height: 180px;
+  background-color: #01385E;
+position: absolute;
+top: 100px;
+right: 250px;
+}
+.sixth{
+    width: 90px;
+  height: 90px;
+  background-color: #01385E;
+position: absolute;
+top:  0px;
+right: 250px;
+border-radius: 50%;
+}
+.seventh{
+     width: 60px;
+  height: 180px;
+  background-color: #01385E;
+position: absolute;
+top:  150px;
+left: 150px;
+
+}
